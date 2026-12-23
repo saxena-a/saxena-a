@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-label="Hand me the problem nobody owns. Five order tickets hang on a rail, each stamped taken.">
+<style>.h{font:700 64px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-2.5px;fill:#1d1a10}.q{font:700 17px "Courier New",Courier,monospace;fill:#1d1a10}.s{font:700 17px "Courier New",Courier,monospace;fill:#c8231c}.st{animation:p .35s both}@keyframes p{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.st{animation:none}}</style>
+<rect width="1200" height="440" fill="#ffd23f"/><text class="h" x="44" y="112">Hand me the problem nobody owns.</text>
+<g transform="rotate(-1.4 148 176)"><path d="M44 176H252V396L239 404 L226 396 L213 404 L200 396 L187 404 L174 396 L161 404 L148 396 L135 404 L122 396 L109 404 L96 396 L83 404 L70 396 L57 404 L44 396Z" fill="#fffef8"/>
+<text class="q" x="58" y="226">Nothing ships.</text>
+<text class="q" x="58" y="251">The backlog is</text>
+<text class="q" x="58" y="276">a year deep.</text>
+<g class="st" style="animation-delay:0.60s"><g transform="rotate(-6 104 352)"><rect x="58" y="332" width="84" height="32" fill="none" stroke="#c8231c" stroke-width="2.5"/><text class="s" x="100" y="354" text-anchor="middle">TAKEN</text></g></g></g>
+<g transform="rotate(1 374 176)"><path d="M270 176H478V396L465 404 L452 396 L439 404 L426 396 L413 404 L400 396 L387 404 L374 396 L361 404 L348 396 L335 404 L322 396 L309 404 L296 396 L283 404 L270 396Z" fill="#fffef8"/>
+<text class="q" x="284" y="226">We're raising and</text>
+<text class="q" x="284" y="251">the founder is</text>
+<text class="q" x="284" y="276">doing all of it.</text>
+<g class="st" style="animation-delay:0.95s"><g transform="rotate(-6 330 352)"><rect x="284" y="332" width="84" height="32" fill="none" stroke="#c8231c" stroke-width="2.5"/><text class="s" x="326" y="354" text-anchor="middle">TAKEN</text></g></g></g>
+<g transform="rotate(-0.8 600 176)"><path d="M496 176H704V396L691 404 L678 396 L665 404 L652 396 L639 404 L626 396 L613 404 L600 396 L587 404 L574 396 L561 404 L548 396 L535 404 L522 396 L509 404 L496 396Z" fill="#fffef8"/>
+<text class="q" x="510" y="226">It works in the</text>
+<text class="q" x="510" y="251">lab. Now make</text>
+<text class="q" x="510" y="276">it a product.</text>
+<g class="st" style="animation-delay:1.30s"><g transform="rotate(-6 556 352)"><rect x="510" y="332" width="84" height="32" fill="none" stroke="#c8231c" stroke-width="2.5"/><text class="s" x="552" y="354" text-anchor="middle">TAKEN</text></g></g></g>
+<g transform="rotate(1.3 826 176)"><path d="M722 176H930V396L917 404 L904 396 L891 404 L878 396 L865 404 L852 396 L839 404 L826 396 L813 404 L800 396 L787 404 L774 396 L761 404 L748 396 L735 404 L722 396Z" fill="#fffef8"/>
+<text class="q" x="736" y="226">Are we leaking</text>
+<text class="q" x="736" y="251">customer data?</text>
+<g class="st" style="animation-delay:1.65s"><g transform="rotate(-6 782 352)"><rect x="736" y="332" width="84" height="32" fill="none" stroke="#c8231c" stroke-width="2.5"/><text class="s" x="778" y="354" text-anchor="middle">TAKEN</text></g></g></g>
+<g transform="rotate(-1 1052 176)"><path d="M948 176H1156V396L1143 404 L1130 396 L1117 404 L1104 396 L1091 404 L1078 396 L1065 404 L1052 396 L1039 404 L1026 396 L1013 404 L1000 396 L987 404 L974 396 L961 404 L948 396Z" fill="#fffef8"/>
+<text class="q" x="962" y="226">Nobody knows</text>
+<text class="q" x="962" y="251">how long this</text>
+<text class="q" x="962" y="276">integration</text>
+<text class="q" x="962" y="301">takes.</text>
+<g class="st" style="animation-delay:2.00s"><g transform="rotate(-6 1008 352)"><rect x="962" y="332" width="84" height="32" fill="none" stroke="#c8231c" stroke-width="2.5"/><text class="s" x="1004" y="354" text-anchor="middle">TAKEN</text></g></g></g>
+<rect y="164" width="1200" height="22" fill="#8d8b84"/><rect y="164" width="1200" height="4" fill="#6b6962"/><rect y="182" width="1200" height="4" fill="#6b6962"/></svg>
