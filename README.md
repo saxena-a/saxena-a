@@ -1,8 +1,8 @@
-<a href="https://saxena-a.github.io"><img src="tickets.svg" width="100%" alt="Hand me the problem nobody owns. Five problem tickets hang on a rail, each stamped taken."></a>
+<a href="https://aryansaxena.fyi"><img src="tickets.svg" width="100%" alt="Hand me the problem nobody owns. Five problem tickets hang on a rail, each stamped taken."></a>
 
 I'm Aryan. I'm looking for a **founder's office or chief of staff role** at an early startup, working next to the founders on whatever has no owner yet.
 
-**[Pick a ticket and see what I'd do with it](https://saxena-a.github.io)**
+**My website: [aryansaxena.fyi](https://aryansaxena.fyi).** Pick a ticket there and see what I did with one like it.
 
 | The ticket | What I did with one like it |
 | :-- | :-- |
